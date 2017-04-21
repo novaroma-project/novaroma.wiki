@@ -8,4 +8,4 @@
 "%voteCount%"
 "%runtime%"
 
-Not working correctly: "%videoQuality%"
+& Not available if not defined explicitly: "%videoQuality%"
