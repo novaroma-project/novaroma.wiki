@@ -7,4 +7,5 @@
 "%genres%"
 "%voteCount%"
 "%runtime%"
-"%videoQuality%"
+
+Not working correctly: "%videoQuality%"
